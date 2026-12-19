@@ -277,7 +277,7 @@ h2 span span {
 .BB {
     width: 450px;
     height: 450px;
-    margin-right: 100px;
+    margin-right: 10px;
 }
 
 .about-image:hover {
@@ -934,10 +934,12 @@ a {
     .skill img {
         width: 45px;
         height: 45px;
+        left: 3px;
     }
 
     .skill span {
         font-size: 13px;
+        right: 5px;
     }
 }
 
